@@ -1,0 +1,14 @@
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\config\SpringConfig.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\controller\StudentController.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\controller\UserController.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\model\Student.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\model\User.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\model\UserPrinciple.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\repository\StudentRepo.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\repository\UserRepo.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\service\JwtFilter.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\service\JwtService.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\service\MyUserDetailService.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\service\StudentService.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\service\UserService.java
+C:\Users\Kanimozhi\Desktop\Student\src\main\java\com\example\studentmanagementsystem\StudentManagementSystemApplication.java

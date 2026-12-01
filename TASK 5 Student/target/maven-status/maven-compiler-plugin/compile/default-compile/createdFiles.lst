@@ -1,0 +1,14 @@
+com\example\studentmanagementsystem\repository\StudentRepo.class
+com\example\studentmanagementsystem\config\SpringConfig.class
+com\example\studentmanagementsystem\model\Student.class
+com\example\studentmanagementsystem\repository\UserRepo.class
+com\example\studentmanagementsystem\service\JwtService.class
+com\example\studentmanagementsystem\model\UserPrinciple.class
+com\example\studentmanagementsystem\service\JwtFilter.class
+com\example\studentmanagementsystem\StudentManagementSystemApplication.class
+com\example\studentmanagementsystem\controller\StudentController.class
+com\example\studentmanagementsystem\model\User.class
+com\example\studentmanagementsystem\service\UserService.class
+com\example\studentmanagementsystem\service\StudentService.class
+com\example\studentmanagementsystem\service\MyUserDetailService.class
+com\example\studentmanagementsystem\controller\UserController.class
